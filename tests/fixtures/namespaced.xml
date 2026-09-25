@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<feedback xmlns="urn:ietf:params:xml:ns:dmarc-2.0" xmlns:x="urn:ietf:params:xml:ns:dmarc-2.0">
+  <report_metadata><org_name>NS Receiver</org_name><report_id>ns-1</report_id>
+    <date_range><begin>1758672000</begin><end>1758758399</end></date_range></report_metadata>
+  <policy_published><domain>shop.example</domain><p>reject</p></policy_published>
+  <x:record><row><source_ip>192.0.2.10</source_ip><count>5</count>
+    <policy_evaluated><disposition>none</disposition><dkim>pass</dkim><spf>fail</spf></policy_evaluated></row>
+    <identifiers><header_from>shop.example</header_from></identifiers>
+    <auth_results><dkim><domain>shop.example</domain><result>pass</result></dkim></auth_results></x:record>
+</feedback>

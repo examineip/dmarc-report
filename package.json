@@ -1,0 +1,21 @@
+{
+  "name": "dmarc-report",
+  "version": "1.0.0",
+  "description": "Read DMARC aggregate reports (zip, gzip or XML) and find the senders that authenticate - but not as you. No dependencies; Node and browser.",
+  "main": "dmarc-report.js",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run.js",
+    "fixtures": "python tests/make-fixtures.py"
+  },
+  "keywords": ["dmarc", "rua", "aggregate-report", "email", "zip", "gzip", "spf", "dkim"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/examineip/dmarc-report.git"
+  },
+  "homepage": "https://tools.examineip.com/dmarc-report-reader/",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# archives are binary
+*.zip binary
+*.gz binary
