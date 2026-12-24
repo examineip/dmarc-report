@@ -7,7 +7,7 @@ arrive as `.zip`, `.gz` or bare `.xml`, and they are unreadable as they come. Th
 three, in Node or in the browser, with no dependencies.
 
 ```js
-const dmarcReport = require('dmarc-report');
+const dmarcReport = require('./dmarc-report');
 
 const [report] = await dmarcReport.read(fs.readFileSync('google.com!example.com!1758672000.zip'));
 
